@@ -1,0 +1,4 @@
+afk:
+  time: 300 # Segundos AFK Antes del kick
+  check-interval: 1 # Segundos
+  kick-message: "&cHas sido expulsado por estar AFK"

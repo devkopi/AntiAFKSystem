@@ -1,0 +1,10 @@
+name: Antiafk
+version: '1.0'
+main: org.ccoding.antiafk.Antiafk
+api-version: '1.21'
+author: ccoding
+
+permissions:
+  antiafk.bypass:
+    description: Ignora el sistema Anti-AFK
+    default: op
